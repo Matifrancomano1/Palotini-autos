@@ -1,0 +1,53 @@
+import data from "@/data/autos.json";
+
+export type Foto = { src: string; cap: string; th?: string };
+
+export type Auto = {
+  slug: string;
+  titulo: string;
+  marca: string;
+  modelo: string;
+  anio: string;
+  km: string;
+  comb: string;
+  motor: string;
+  caja: string;
+  trac: string;
+  color: string;
+  carro: string;
+  cat: string;
+  cond: string;
+  precio: string | null;
+  desc: string;
+  equip: string[];
+  fotos: Foto[];
+  card: string;
+  thumbs?: string;
+};
+
+/** Todo el stock sale de data/autos.json. Para agregar o sacar un auto, editá ese archivo. */
+export const AUTOS = data as Auto[];
+
+export const SITE_URL = "https://www.palotiniautos.com.ar";
+export const WA = "5492262526436";
+export const TEL = "2262 526436";
+export const INSTAGRAM = "https://www.instagram.com/palotiniautos";
+
+export const LOCALES = [
+  { nombre: "Palotini Autos · Av. 59", dir: "Av. 59 N° 1444" },
+  { nombre: "Palotini Autos · Diagonal San Martín", dir: "Av. Diagonal San Martín 1060" },
+];
+
+export const getAuto = (slug: string) => AUTOS.find((a) => a.slug === slug);
+
+/** Las rutas del JSON son "img/x.webp"; en Next se sirven desde /public, así que van con "/" adelante. */
+export const img = (p: string) => (p.startsWith("/") || p.startsWith("http") ? p : "/" + p);
+
+export const waLink = (m: string) => "https://wa.me/" + WA + "?text=" + encodeURIComponent(m);
+export const msgFor = (v: Auto) => `¡Hola! Me interesa la ${v.titulo} (${v.anio}, ${v.km}). Ref: ${v.slug}`;
+export const pad = (n: number) => String(n).padStart(2, "0");
+
+export const similares = (v: Auto, n = 3) =>
+  AUTOS.filter((x) => x.slug !== v.slug)
+    .sort((a, b) => Number(b.cat === v.cat) - Number(a.cat === v.cat))
+    .slice(0, n);
