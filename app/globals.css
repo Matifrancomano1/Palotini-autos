@@ -49,6 +49,16 @@ header nav a{text-decoration:none}header nav a:hover{color:#9a7b00}
 .title{font-size:clamp(40px,6vw,68px)}.title span{color:#9a9a96}
 .lead{max-width:56ch;color:var(--soft);margin:18px 0 0;font-size:15px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:26px;margin-top:40px}
+.stock-filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.stock-filters button{min-height:42px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 14px;font:700 12.5px var(--body);cursor:pointer}
+.stock-filters button span{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-left:8px;border-radius:50%;background:var(--chip);font-size:11px}
+.stock-filters button.active{border-color:var(--blk);background:var(--blk);color:#fff}
+.stock-filters button.active span{background:var(--y);color:var(--ink)}
+.stock-category{margin-top:38px}
+.stock-category-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;border-bottom:2px solid var(--ink);padding-bottom:10px}
+.stock-category-head h3{margin:0;font:800 clamp(26px,4vw,38px)/1 var(--disp);letter-spacing:-.04em}
+.stock-category-head span{color:var(--soft);font:700 11px var(--body);letter-spacing:.16em;text-transform:uppercase}
+.stock-category .grid{margin-top:20px}
 .card{background:#fff;cursor:pointer;text-align:left;border:0;padding:0;font:inherit;color:inherit;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.10)}
 .ph{position:relative;aspect-ratio:1/0.86;overflow:hidden;background:#ddd}
