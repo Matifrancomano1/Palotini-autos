@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { INSTAGRAM, LOCALES, TEL, waLink } from "@/lib/autos";
+import { INSTAGRAM, LOCALES, TEL, TEL2, waLink } from "@/lib/autos";
 
 /** Piezas fijas del sitio: franja, encabezado, locales, pie y botón de WhatsApp. */
 
@@ -65,7 +65,7 @@ export function Footer() {
       <div className="wrap">
         <span>© Palotini Autos · {LOCALES.map((l) => l.dir).join(" y ")} · Necochea</span>
         <span>
-          <a href={INSTAGRAM} target="_blank" rel="noopener">Instagram @palotiniautos</a> · Tel. {TEL}
+          <a href={INSTAGRAM} target="_blank" rel="noopener">Instagram @palotiniautos</a> · Tel. {TEL} · {TEL2}
         </span>
       </div>
     </footer>

@@ -31,7 +31,9 @@ export const AUTOS = data as Auto[];
 
 export const SITE_URL = "https://www.palotiniautos.com.ar";
 export const WA = "5492262621288";
+export const WA2 = "5492262635053";
 export const TEL = "2262 62-1288";
+export const TEL2 = "2262 635053";
 export const INSTAGRAM = "https://www.instagram.com/palotiniautos";
 
 export const LOCALES = [
