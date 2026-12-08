@@ -17,6 +17,7 @@ export type Auto = {
   carro: string;
   cat: string;
   cond: string;
+  destacado?: string;
   precio: string | null;
   desc: string;
   equip: string[];
@@ -29,8 +30,8 @@ export type Auto = {
 export const AUTOS = data as Auto[];
 
 export const SITE_URL = "https://www.palotiniautos.com.ar";
-export const WA = "5492262526436";
-export const TEL = "2262 526436";
+export const WA = "5492262621288";
+export const TEL = "2262 62-1288";
 export const INSTAGRAM = "https://www.instagram.com/palotiniautos";
 
 export const LOCALES = [

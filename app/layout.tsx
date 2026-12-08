@@ -31,7 +31,7 @@ const jsonLd = {
   name: "Palotini Autos",
   description: "Concesionaria multimarca de autos 0 km y usados en Necochea.",
   url: SITE_URL,
-  telephone: "+54 2262 526436",
+  telephone: "+54 9 2262 62-1288",
   image: SITE_URL + "/img/og.jpg",
   sameAs: ["https://www.instagram.com/palotiniautos"],
   address: [

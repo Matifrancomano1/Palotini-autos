@@ -59,6 +59,7 @@ export default function StockGrid() {
           decoding="async"
         />
         {v.cond === "0 km" && <span className="zero">0 KM</span>}
+        {v.destacado && <span className="featured">{v.destacado}</span>}
       </div>
       <div className="cb">
         <div className="brand">{v.marca}</div>
