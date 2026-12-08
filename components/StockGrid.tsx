@@ -27,6 +27,7 @@ export default function StockGrid() {
   const { abrir } = useSeleccion();
   const precargados = useRef(new Set<string>());
   const [categoriaActiva, setCategoriaActiva] = useState<CategoriaId>("todas");
+  const unidades0Km = AUTOS.filter((v) => v.cond === "0 km");
 
   // Al pasar el mouse por una tarjeta, precarga las 3 primeras fotos de la ficha.
   const precargar = (slug: string) => {
@@ -92,21 +93,38 @@ export default function StockGrid() {
       </div>
 
       {categoriaActiva === "todas" ? (
-        CATEGORIAS.filter((categoria) => categoria.id !== "todas").map((categoria) => {
-          const vehiculos = AUTOS.filter((v) => categoriaDe(v) === categoria.id);
-          if (!vehiculos.length) return null;
-          return (
-            <section className="stock-category" key={categoria.id} aria-labelledby={`categoria-${categoria.id}`}>
+        <>
+          {unidades0Km.length > 0 && (
+            <section className="stock-category stock-zero" aria-labelledby="categoria-0km">
               <div className="stock-category-head">
-                <h3 id={`categoria-${categoria.id}`}>{categoria.nombre}</h3>
-                <span>{vehiculos.length} {vehiculos.length === 1 ? "unidad" : "unidades"}</span>
+                <div>
+                  <p className="stock-kicker">Nuevos · Sin uso</p>
+                  <h3 id="categoria-0km">0 km</h3>
+                </div>
+                <span>{unidades0Km.length} {unidades0Km.length === 1 ? "unidad" : "unidades"}</span>
               </div>
               <div className="grid">
-                {vehiculos.map((v, i) => renderCard(v, i))}
+                {unidades0Km.map((v, i) => renderCard(v, i))}
               </div>
             </section>
-          );
-        })
+          )}
+
+          {CATEGORIAS.filter((categoria) => categoria.id !== "todas").map((categoria) => {
+            const vehiculos = AUTOS.filter((v) => v.cond !== "0 km" && categoriaDe(v) === categoria.id);
+            if (!vehiculos.length) return null;
+            return (
+              <section className="stock-category" key={categoria.id} aria-labelledby={`categoria-${categoria.id}`}>
+                <div className="stock-category-head">
+                  <h3 id={`categoria-${categoria.id}`}>{categoria.nombre}</h3>
+                  <span>{vehiculos.length} {vehiculos.length === 1 ? "unidad" : "unidades"}</span>
+                </div>
+                <div className="grid">
+                  {vehiculos.map((v, i) => renderCard(v, i))}
+                </div>
+              </section>
+            );
+          })}
+        </>
       ) : (
         <div className="grid">
           {AUTOS.filter((v) => categoriaDe(v) === categoriaActiva).map((v, i) => renderCard(v, i))}

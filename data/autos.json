@@ -2261,5 +2261,46 @@
       { "src": "img/toyota-rav4-4wd-17.webp", "cap": "Panel de puerta" }
     ],
     "card": "img/toyota-rav4-4wd-01-card.webp"
+  },
+  {
+    "slug": "ford-territory-titanium-2026",
+    "titulo": "Ford Territory Titanium EcoBoost",
+    "marca": "Ford",
+    "modelo": "Territory Titanium EcoBoost",
+    "anio": "2026",
+    "km": "0 km",
+    "comb": "Nafta",
+    "motor": "EcoBoost",
+    "caja": "Automática",
+    "trac": "A confirmar",
+    "color": "A confirmar",
+    "carro": "SUV",
+    "cat": "suv",
+    "cond": "0 km",
+    "destacado": "NUEVA",
+    "precio": null,
+    "desc": "FORD TERRITORY TITANIUM ECOBOOST\n\n0 km\n\nPrecio a consultar",
+    "equip": [
+      "Versión Titanium",
+      "Motor EcoBoost",
+      "Transmisión automática",
+      "SUV",
+      "Consultá disponibilidad y características de la unidad"
+    ],
+    "fotos": [
+      { "src": "img/ford-territory-titanium-2026-01.webp", "cap": "Vista exterior" },
+      { "src": "img/ford-territory-titanium-2026-02.webp", "cap": "Vista exterior" },
+      { "src": "img/ford-territory-titanium-2026-03.webp", "cap": "Vista exterior" },
+      { "src": "img/ford-territory-titanium-2026-04.webp", "cap": "Vista exterior" },
+      { "src": "img/ford-territory-titanium-2026-05.webp", "cap": "Vista exterior" },
+      { "src": "img/ford-territory-titanium-2026-06.webp", "cap": "Vista exterior" },
+      { "src": "img/ford-territory-titanium-2026-07.webp", "cap": "Vista exterior" },
+      { "src": "img/ford-territory-titanium-2026-08.webp", "cap": "Interior" },
+      { "src": "img/ford-territory-titanium-2026-09.webp", "cap": "Interior" },
+      { "src": "img/ford-territory-titanium-2026-10.webp", "cap": "Interior" },
+      { "src": "img/ford-territory-titanium-2026-11.webp", "cap": "Interior" },
+      { "src": "img/ford-territory-titanium-2026-12.webp", "cap": "Vista exterior" }
+    ],
+    "card": "img/ford-territory-titanium-2026-01-card.webp"
   }
 ]
