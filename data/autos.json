@@ -459,6 +459,7 @@
     "carro": "Pick-up cabina doble",
     "cat": "pickup",
     "cond": "0 km",
+    "destacado": "NUEVA",
     "precio": null,
     "desc": "Ford Ranger XL cabina doble 2025, 0 km. Motor 2.0 turbodiésel con caja manual de 6 velocidades y tracción 4x2. Equipada con pantalla táctil vertical, tablero digital, volante multifunción con control de crucero, aire acondicionado y levantavidrios eléctricos. La pick-up ideal para trabajo y uso diario. Consultá por financiación y permuta.",
     "equip": [
@@ -557,6 +558,7 @@
     "carro": "Pick-up cabina doble",
     "cat": "pickup",
     "cond": "0 km",
+    "destacado": "NUEVA",
     "precio": null,
     "desc": "Volkswagen Saveiro Extreme cabina doble, 0 km, color negro. La versión tope de gama de la Saveiro: motor naftero 1.6 MSI con caja manual de 5 velocidades. Equipada con barra antivuelco, cubre caja, barras de techo, pantalla táctil, volante multifunción en cuero, butacas en cuero sintético con logo Saveiro, pedalera de aluminio, sensores de estacionamiento traseros y llantas de aleación de 15\". Consultá por financiación y permuta.",
     "equip": [
@@ -783,6 +785,7 @@
     "carro": "Sedán 4 puertas",
     "cat": "sedan",
     "cond": "0 km",
+    "destacado": "NUEVA",
     "precio": null,
     "desc": "Toyota Corolla HEV 1.8 SEG 2025, 0 km. La versión tope de gama del sedán híbrido de Toyota: motor naftero 1.8 combinado con motor eléctrico y caja automática eCVT, con modo EV para circular en eléctrico a baja velocidad. Interior en cuero perforado, pantalla táctil central, tablero digital, climatizador automático bizona, ópticas full LED y llantas de 17\". Consultá por financiación y permuta.",
     "equip": [
@@ -1475,94 +1478,6 @@
     ],
     "card": "img/chery-tiggo-2011-01-card.webp",
     "thumbs": "img/chery-tiggo-2011-thumbs.webp"
-  },
-  {
-    "slug": "fiat-toro-freedom-2017",
-    "titulo": "Fiat Toro Freedom 2.0 Turbo Diésel 4x4 Manual",
-    "marca": "Fiat",
-    "modelo": "Toro",
-    "anio": "2017",
-    "km": "195.000 km",
-    "comb": "Diésel",
-    "motor": "2.0 Multijet turbodiésel · 170 CV",
-    "caja": "Manual 6 vel.",
-    "trac": "4x4",
-    "color": "Bordó",
-    "carro": "Pick-up cabina doble",
-    "cat": "pickup",
-    "cond": "Usado",
-    "precio": null,
-    "desc": "Fiat Toro Freedom 2.0 turbodiésel 4x4 2017 con 195.000 km, color bordó. Pick-up con motor Multijet de 170 CV, caja manual de 6 velocidades y tracción 4x4 con selector. Equipada con tapizado en cuero negro, pantalla táctil con navegación, climatizador automático, volante multifunción con control de crucero, cubre caja, barras de techo, sensores de estacionamiento traseros y llantas de aleación. Consultá por financiación y permuta.",
-    "equip": [
-      "Motor 2.0 Multijet turbodiésel de 170 CV",
-      "Caja manual de 6 velocidades",
-      "Tracción 4x4 con selector 4WD AUTO / 4WD LOCK",
-      "Tapizado en cuero negro con logo Toro bordado",
-      "Pantalla táctil con radio, Bluetooth y navegación",
-      "Climatizador automático",
-      "Volante multifunción con control de crucero",
-      "Puerto USB y entrada auxiliar",
-      "Cubre caja de lona y portón trasero de doble hoja",
-      "Barras de techo y spoiler con tercer stop",
-      "Sensores de estacionamiento traseros",
-      "Faros antiniebla y llantas de aleación"
-    ],
-    "fotos": [
-      {
-        "src": "img/fiat-toro-freedom-2017-01.webp",
-        "cap": "Frente 3/4 derecho"
-      },
-      {
-        "src": "img/fiat-toro-freedom-2017-02.webp",
-        "cap": "Frente 3/4 izquierdo"
-      },
-      {
-        "src": "img/fiat-toro-freedom-2017-03.webp",
-        "cap": "Frente"
-      },
-      {
-        "src": "img/fiat-toro-freedom-2017-04.webp",
-        "cap": "Trasera 3/4 izquierda con cubre caja"
-      },
-      {
-        "src": "img/fiat-toro-freedom-2017-05.webp",
-        "cap": "Trasera"
-      },
-      {
-        "src": "img/fiat-toro-freedom-2017-06.webp",
-        "cap": "Trasera 3/4 derecha"
-      },
-      {
-        "src": "img/fiat-toro-freedom-2017-07.webp",
-        "cap": "Interior - tablero y consola"
-      },
-      {
-        "src": "img/fiat-toro-freedom-2017-08.webp",
-        "cap": "Volante multifunción"
-      },
-      {
-        "src": "img/fiat-toro-freedom-2017-09.webp",
-        "cap": "Pantalla táctil, climatizador y caja manual"
-      },
-      {
-        "src": "img/fiat-toro-freedom-2017-10.webp",
-        "cap": "Butacas delanteras en cuero"
-      },
-      {
-        "src": "img/fiat-toro-freedom-2017-11.webp",
-        "cap": "Butacas delanteras y consola"
-      },
-      {
-        "src": "img/fiat-toro-freedom-2017-12.webp",
-        "cap": "Asientos traseros"
-      },
-      {
-        "src": "img/fiat-toro-freedom-2017-13.webp",
-        "cap": "Plazas traseras"
-      }
-    ],
-    "card": "img/fiat-toro-freedom-2017-01-card.webp",
-    "thumbs": "img/fiat-toro-freedom-2017-thumbs.webp"
   },
   {
     "slug": "citroen-berlingo-2015",
@@ -2302,5 +2217,125 @@
       { "src": "img/ford-territory-titanium-2026-11.webp", "cap": "Tablero y volante" }
     ],
     "card": "img/ford-territory-titanium-2026-01-card.webp"
+  },
+  {
+    "slug": "peugeot-208-0km",
+    "titulo": "Peugeot 208 0 km",
+    "marca": "Peugeot",
+    "modelo": "208",
+    "anio": "A confirmar",
+    "km": "0 km",
+    "comb": "A confirmar",
+    "motor": "A confirmar",
+    "caja": "A confirmar",
+    "trac": "A confirmar",
+    "color": "Blanco",
+    "carro": "Hatchback 5 puertas",
+    "cat": "autos",
+    "cond": "0 km",
+    "destacado": "NUEVA",
+    "precio": null,
+    "desc": "Peugeot 208 0 km. Consultá por versión, equipamiento, precio y disponibilidad.",
+    "equip": [
+      "Unidad 0 km",
+      "Versión y equipamiento a confirmar"
+    ],
+    "fotos": [
+      { "src": "img/peugeot-208-0km-01.webp", "cap": "Frente con cartel Palotini Autos" },
+      { "src": "img/peugeot-208-0km-02.webp", "cap": "Frente 3/4" },
+      { "src": "img/peugeot-208-0km-03.webp", "cap": "Frente 3/4 desde el otro lado" },
+      { "src": "img/peugeot-208-0km-04.webp", "cap": "Interior y puesto de manejo" },
+      { "src": "img/peugeot-208-0km-05.webp", "cap": "Volante y tablero" },
+      { "src": "img/peugeot-208-0km-06.webp", "cap": "Lateral" },
+      { "src": "img/peugeot-208-0km-07.webp", "cap": "Consola central" },
+      { "src": "img/peugeot-208-0km-08.webp", "cap": "Trasera" },
+      { "src": "img/peugeot-208-0km-09.webp", "cap": "Trasera 3/4" },
+      { "src": "img/peugeot-208-0km-10.webp", "cap": "Lateral trasero" },
+      { "src": "img/peugeot-208-0km-11.webp", "cap": "Interior trasero" },
+      { "src": "img/peugeot-208-0km-12.webp", "cap": "Asientos traseros" },
+      { "src": "img/peugeot-208-0km-13.webp", "cap": "Interior" }
+    ],
+    "card": "img/peugeot-208-0km-01-card.webp"
+  },
+  {
+    "slug": "nissan-frontier-2003",
+    "titulo": "Nissan Frontier 2003",
+    "marca": "Nissan",
+    "modelo": "Frontier",
+    "anio": "2003",
+    "km": "394.000 km",
+    "comb": "A confirmar",
+    "motor": "A confirmar",
+    "caja": "A confirmar",
+    "trac": "A confirmar",
+    "color": "Gris plata",
+    "carro": "Pick-up",
+    "cat": "pickup",
+    "cond": "Usado",
+    "precio": null,
+    "desc": "Nissan Frontier 2003 con 394.000 km. Consultá por versión, equipamiento, precio y disponibilidad.",
+    "equip": [
+      "Año 2003",
+      "Kilometraje: 394.000 km",
+      "Versión y equipamiento a confirmar"
+    ],
+    "fotos": [
+      { "src": "img/nissan-frontier-2003-01.webp", "cap": "Frente 3/4 con cartel Palotini Autos" },
+      { "src": "img/nissan-frontier-2003-02.webp", "cap": "Frente 3/4" },
+      { "src": "img/nissan-frontier-2003-03.webp", "cap": "Frente" },
+      { "src": "img/nissan-frontier-2003-04.webp", "cap": "Interior" },
+      { "src": "img/nissan-frontier-2003-05.webp", "cap": "Asientos delanteros" },
+      { "src": "img/nissan-frontier-2003-06.webp", "cap": "Tablero y volante" },
+      { "src": "img/nissan-frontier-2003-07.webp", "cap": "Asientos traseros" },
+      { "src": "img/nissan-frontier-2003-08.webp", "cap": "Lateral" },
+      { "src": "img/nissan-frontier-2003-09.webp", "cap": "Lateral 3/4" },
+      { "src": "img/nissan-frontier-2003-10.webp", "cap": "Caja de carga" },
+      { "src": "img/nissan-frontier-2003-11.webp", "cap": "Lateral y caja" },
+      { "src": "img/nissan-frontier-2003-12.webp", "cap": "Llantas y neumáticos" },
+      { "src": "img/nissan-frontier-2003-13.webp", "cap": "Interior" },
+      { "src": "img/nissan-frontier-2003-14.webp", "cap": "Trasera con cartel Palotini Autos" }
+    ],
+    "card": "img/nissan-frontier-2003-01-card.webp"
+  },
+  {
+    "slug": "audi-a5-sportback-2024",
+    "titulo": "Audi A5 Sportback 45 TFSI quattro",
+    "marca": "Audi",
+    "modelo": "A5 Sportback 45 TFSI quattro",
+    "anio": "2024",
+    "km": "49.000 km",
+    "comb": "Nafta",
+    "motor": "45 TFSI (detalle a confirmar)",
+    "caja": "A confirmar",
+    "trac": "quattro",
+    "color": "Gris",
+    "carro": "Sportback 5 puertas",
+    "cat": "autos",
+    "cond": "Usado",
+    "precio": null,
+    "desc": "Audi A5 Sportback 45 TFSI quattro 2024 con 49.000 km. Consultá por equipamiento, precio y disponibilidad.",
+    "equip": [
+      "Versión 45 TFSI",
+      "Tracción quattro",
+      "Carrocería Sportback",
+      "Transmisión y equipamiento a confirmar"
+    ],
+    "fotos": [
+      { "src": "img/audi-a5-sportback-2024-01.webp", "cap": "Frente 3/4 con cartel Palotini Autos" },
+      { "src": "img/audi-a5-sportback-2024-02.webp", "cap": "Frente con cartel Palotini Autos" },
+      { "src": "img/audi-a5-sportback-2024-03.webp", "cap": "Llantas" },
+      { "src": "img/audi-a5-sportback-2024-04.webp", "cap": "Interior" },
+      { "src": "img/audi-a5-sportback-2024-05.webp", "cap": "Interior y puesto de manejo" },
+      { "src": "img/audi-a5-sportback-2024-06.webp", "cap": "Tablero" },
+      { "src": "img/audi-a5-sportback-2024-07.webp", "cap": "Consola central" },
+      { "src": "img/audi-a5-sportback-2024-08.webp", "cap": "Trasera 3/4" },
+      { "src": "img/audi-a5-sportback-2024-09.webp", "cap": "Trasera" },
+      { "src": "img/audi-a5-sportback-2024-10.webp", "cap": "Lateral trasero" },
+      { "src": "img/audi-a5-sportback-2024-11.webp", "cap": "Volante" },
+      { "src": "img/audi-a5-sportback-2024-12.webp", "cap": "Asientos" },
+      { "src": "img/audi-a5-sportback-2024-13.webp", "cap": "Interior trasero" },
+      { "src": "img/audi-a5-sportback-2024-14.webp", "cap": "Interior y butacas" }
+    ],
+    "card": "img/audi-a5-sportback-2024-01-card.webp"
   }
 ]

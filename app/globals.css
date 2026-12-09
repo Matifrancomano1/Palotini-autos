@@ -59,7 +59,7 @@ header nav a{text-decoration:none}header nav a:hover{color:#9a7b00}
 .stock-category-head h3{margin:0;font:800 clamp(26px,4vw,38px)/1 var(--disp);letter-spacing:-.04em}
 .stock-category-head span{color:var(--soft);font:700 11px var(--body);letter-spacing:.16em;text-transform:uppercase}
 .stock-category .grid{margin-top:20px}
-.stock-zero{margin-top:0;padding:24px;background:#f0f0ec;border:1px solid var(--line)}
+.stock-zero{margin-top:0;padding:24px;background:#f7f2d9;border:1px solid var(--line);border-left:6px solid var(--y)}
 .stock-zero .stock-category-head{border-bottom:0;padding-bottom:0}
 .stock-zero .stock-category-head h3{color:var(--ink)}
 .stock-kicker{margin:0 0 6px;color:#777770;font:800 10px var(--body);letter-spacing:.18em;text-transform:uppercase}

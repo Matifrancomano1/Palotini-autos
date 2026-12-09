@@ -23,6 +23,9 @@ const categoriaDe = (v: (typeof AUTOS)[number]): Exclude<CategoriaId, "todas"> =
   return "autos";
 };
 
+const priorizar0Km = (vehiculos: (typeof AUTOS)[number][]) =>
+  [...vehiculos].sort((a, b) => Number(b.cond === "0 km") - Number(a.cond === "0 km"));
+
 export default function StockGrid() {
   const { abrir } = useSeleccion();
   const precargados = useRef(new Set<string>());
@@ -127,7 +130,7 @@ export default function StockGrid() {
         </>
       ) : (
         <div className="grid">
-          {AUTOS.filter((v) => categoriaDe(v) === categoriaActiva).map((v, i) => renderCard(v, i))}
+          {priorizar0Km(AUTOS.filter((v) => categoriaDe(v) === categoriaActiva)).map((v, i) => renderCard(v, i))}
         </div>
       )}
     </div>
