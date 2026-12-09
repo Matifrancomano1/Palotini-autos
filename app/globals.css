@@ -25,10 +25,16 @@ header nav a{text-decoration:none}header nav a:hover{color:#9a7b00}
 .hdr-note{margin-left:auto;text-align:right;font:700 10px var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--soft);line-height:1.6}
 @media(min-width:861px){.hdr-note{display:none}}
 @media(max-width:860px){header nav{display:none}}
+@media(max-width:860px){.hero{min-height:680px}.hero-cars{inset:0;width:100%;height:58%;bottom:auto;grid-template-columns:1fr 1fr}.hero::after{background:linear-gradient(180deg,rgba(10,14,22,.05) 12%,rgba(10,14,22,.72) 52%,rgba(10,14,22,.96) 78%)}.hero .wrap{padding-block:280px 24px}.hero h1{font-size:clamp(44px,13vw,68px)}.hero p{max-width:38ch}.hero-car figcaption{right:10px;bottom:10px;font-size:8.5px;padding:6px 8px}}
+@media(max-width:520px){.hero{min-height:640px}.hero-cars{height:52%}.hero .wrap{padding-block:260px 20px}.hero h1{font-size:clamp(42px,14vw,58px)}.hero p{margin-block:16px;font-size:14px}.tags{display:none}.ctas{margin-top:18px}.ctas .btn{min-height:46px;padding-inline:14px;font-size:11px}}
 /* hero */
 .hero{position:relative;background:#0e1420;color:#fff;overflow:hidden;min-height:min(92vh,760px);display:flex;align-items:flex-end}
-.hero picture{position:absolute;inset:0}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;opacity:.55}
+.hero-cars{position:absolute;inset:0 0 0 auto;width:58%;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.hero-car{position:relative;margin:0;overflow:hidden;background:#d9dde2}
+.hero-car img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.92)}
+.hero-peugeot img{object-position:48% center}
+.hero-territory img{object-position:55% center}
+.hero-car figcaption{position:absolute;right:18px;bottom:18px;z-index:2;padding:7px 10px;background:rgba(14,20,32,.88);color:#fff;font:800 10px var(--body);letter-spacing:.14em;text-transform:uppercase}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,22,.15),rgba(10,14,22,.85) 75%)}
 .hero .wrap{position:relative;z-index:1;width:100%;padding-block:80px 34px}
 .dot{display:flex;align-items:center;gap:10px;font:700 11px var(--body);letter-spacing:.2em;text-transform:uppercase;margin-bottom:22px}

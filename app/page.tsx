@@ -12,20 +12,28 @@ export default function Home() {
       <Header />
 
       <section className="hero" id="inicio">
-        <picture>
-          <source type="image/webp" srcSet="/img/hero-820.webp 820w, /img/hero-1600.webp 1600w" sizes="100vw" />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/img/hero-1600.jpg"
-            srcSet="/img/hero-820.jpg 820w, /img/hero-1600.jpg 1600w"
-            sizes="100vw"
-            alt="Volkswagen Saveiro Extreme negra en el salón de Palotini Autos"
-            fetchPriority="high"
-            decoding="async"
-            width={1600}
-            height={1200}
-          />
-        </picture>
+        <div className="hero-cars" aria-label="Peugeot 208 y Ford Territory, unidades 0 km">
+          <figure className="hero-car hero-peugeot">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/img/peugeot-208-0km-02.webp"
+              alt="Peugeot 208 0 km en vista 3/4"
+              fetchPriority="high"
+              decoding="async"
+            />
+            <figcaption>Peugeot 208</figcaption>
+          </figure>
+          <figure className="hero-car hero-territory">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/img/ford-territory-titanium-2026-10.webp"
+              alt="Ford Territory Titanium 0 km en vista 3/4"
+              fetchPriority="high"
+              decoding="async"
+            />
+            <figcaption>Ford Territory</figcaption>
+          </figure>
+        </div>
         <div className="wrap">
           <div className="dot">Palotini Autos · Necochea</div>
           <h1 className="disp">Encontrá<br />tu próximo<br /><em>auto.</em></h1>
