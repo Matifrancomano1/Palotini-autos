@@ -47,15 +47,14 @@ header nav a{text-decoration:none}header nav a:hover{color:#9a7b00}
 .btn.out{border:1.5px solid rgba(255,255,255,.7);color:#fff;background:transparent}
 @media(max-width:860px){
   .hero{min-height:0;display:block}
-  .hero-cars{position:relative;top:auto;right:auto;transform:none;width:100%;height:clamp(240px,60vw,320px);gap:0}
-  .hero-car{height:100%;aspect-ratio:auto}
+  .hero-cars{position:relative;top:auto;right:auto;transform:none;width:100%;height:auto;gap:0}
+  .hero-car{height:auto;aspect-ratio:4/3}
   .hero .wrap{width:100%;max-width:1240px;margin:0 auto;padding:28px max(5vw,18px) 24px}
   .hero h1{font-size:clamp(44px,13vw,68px)}
   .hero p{max-width:38ch}
   .hero-car figcaption{right:10px;bottom:10px;font-size:8.5px;padding:6px 8px}
 }
 @media(max-width:520px){
-  .hero-cars{height:clamp(220px,55vw,280px)}
   .hero .wrap{padding-block:24px 20px}
   .hero h1{font-size:clamp(42px,14vw,58px)}
   .hero p{margin-block:16px;font-size:14px}

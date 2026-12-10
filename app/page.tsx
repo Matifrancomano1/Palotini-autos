@@ -16,8 +16,8 @@ export default function Home() {
           <figure className="hero-car hero-peugeot">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/img/peugeot-208-0km-02.webp"
-              alt="Peugeot 208 0 km en vista 3/4"
+              src="/img/peugeot-208-0km-03.webp"
+              alt="Peugeot 208 0 km de frente en vista 3/4"
               fetchPriority="high"
               decoding="async"
             />
@@ -26,8 +26,8 @@ export default function Home() {
           <figure className="hero-car hero-territory">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/img/ford-territory-titanium-2026-10.webp"
-              alt="Ford Territory Titanium 0 km en vista 3/4"
+              src="/img/ford-territory-titanium-2026-12.webp"
+              alt="Ford Territory Titanium 0 km de frente en vista 3/4"
               fetchPriority="high"
               decoding="async"
             />
