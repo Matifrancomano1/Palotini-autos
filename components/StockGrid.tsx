@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { AUTOS, img } from "@/lib/autos";
+import { AUTOS, fotosOrdenadas, img } from "@/lib/autos";
 import { useSeleccion } from "./SeleccionProvider";
 
 const CATEGORIAS = [
@@ -36,7 +36,9 @@ export default function StockGrid() {
   const precargar = (slug: string) => {
     if (precargados.current.has(slug)) return;
     precargados.current.add(slug);
-    AUTOS.find((a) => a.slug === slug)?.fotos.slice(0, 3).forEach((f) => { new Image().src = img(f.src); });
+    const auto = AUTOS.find((a) => a.slug === slug);
+    if (!auto) return;
+    fotosOrdenadas(auto).slice(0, 3).forEach((f) => { new Image().src = img(f.src); });
   };
 
   const categoriasVisibles = CATEGORIAS.filter(
@@ -53,7 +55,7 @@ export default function StockGrid() {
       onPointerEnter={() => precargar(v.slug)}
       aria-label={`Ver ficha de ${v.titulo}`}
     >
-      <div className="ph">
+      <div className={v.portada ? "ph full-image" : "ph"}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={img(v.card)}

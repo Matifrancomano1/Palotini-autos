@@ -92,7 +92,8 @@
         "cap": "Umbral Ford Performance"
       }
     ],
-    "card": "img/ford-ranger-raptor-2025-01-card.webp",
+    "card": "img/ford-ranger-raptor-2025-cover.webp",
+    "portada": "img/ford-ranger-raptor-2025-02.webp",
     "thumbs": "img/ford-ranger-raptor-2025-thumbs.webp"
   },
   {
@@ -189,7 +190,8 @@
         "cap": "Panel de puerta"
       }
     ],
-    "card": "img/bmw-320i-2017-01-card.webp",
+    "card": "img/bmw-320i-2017-cover.webp",
+    "portada": "img/bmw-320i-2017-01.webp",
     "thumbs": "img/bmw-320i-2017-thumbs.webp"
   },
   {
@@ -265,7 +267,8 @@
         "cap": "Asiento trasero"
       }
     ],
-    "card": "img/vw-amarok-2012-01-card.webp",
+    "card": "img/vw-amarok-2012-cover.webp",
+    "portada": "img/vw-amarok-2012-02.webp",
     "thumbs": "img/vw-amarok-2012-thumbs.webp"
   },
   {
@@ -349,7 +352,8 @@
         "cap": "Panel de puerta"
       }
     ],
-    "card": "img/vw-amarok-v6-highline-2022-01-card.webp",
+    "card": "img/vw-amarok-v6-highline-2022-cover.webp",
+    "portada": "img/vw-amarok-v6-highline-2022-02.webp",
     "thumbs": "img/vw-amarok-v6-highline-2022-thumbs.webp"
   },
   {
@@ -441,7 +445,8 @@
         "cap": "Panel de puerta"
       }
     ],
-    "card": "img/vw-amarok-gris-2012-01-card.webp",
+    "card": "img/vw-amarok-gris-2012-cover.webp",
+    "portada": "img/vw-amarok-gris-2012-02.webp",
     "thumbs": "img/vw-amarok-gris-2012-thumbs.webp"
   },
   {
@@ -540,7 +545,8 @@
         "cap": "Panel de puerta"
       }
     ],
-    "card": "img/ford-ranger-xl-2025-01-card.webp",
+    "card": "img/ford-ranger-xl-2025-cover.webp",
+    "portada": "img/ford-ranger-xl-2025-01.webp",
     "thumbs": "img/ford-ranger-xl-2025-thumbs.webp"
   },
   {
@@ -656,7 +662,8 @@
         "cap": "Panel de puerta"
       }
     ],
-    "card": "img/vw-saveiro-extreme-2025-01-card.webp",
+    "card": "img/vw-saveiro-extreme-2025-cover.webp",
+    "portada": "img/vw-saveiro-extreme-2025-05.webp",
     "thumbs": "img/vw-saveiro-extreme-2025-thumbs.webp"
   },
   {
@@ -767,7 +774,8 @@
         "cap": "TV"
       }
     ],
-    "card": "img/citroen-jumper-motorhome-2015-01-card.webp",
+    "card": "img/citroen-jumper-motorhome-2015-cover.webp",
+    "portada": "img/citroen-jumper-motorhome-2015-01.webp",
     "thumbs": "img/citroen-jumper-motorhome-2015-thumbs.webp"
   },
   {
@@ -860,7 +868,8 @@
         "cap": "Panel de puerta"
       }
     ],
-    "card": "img/toyota-corolla-hev-seg-2025-01-card.webp",
+    "card": "img/toyota-corolla-hev-seg-2025-cover.webp",
+    "portada": "img/toyota-corolla-hev-seg-2025-02.webp",
     "thumbs": "img/toyota-corolla-hev-seg-2025-thumbs.webp"
   },
   {
@@ -951,7 +960,8 @@
         "cap": "Panel de puerta"
       }
     ],
-    "card": "img/citroen-c4-lounge-2018-01-card.webp",
+    "card": "img/citroen-c4-lounge-2018-cover.webp",
+    "portada": "img/citroen-c4-lounge-2018-01.webp",
     "thumbs": "img/citroen-c4-lounge-2018-thumbs.webp"
   },
   {
@@ -1040,7 +1050,8 @@
         "cap": "Panel de puerta con memorias de butaca"
       }
     ],
-    "card": "img/mercedes-benz-a200-sedan-2023-01-card.webp",
+    "card": "img/mercedes-benz-a200-sedan-2023-cover.webp",
+    "portada": "img/mercedes-benz-a200-sedan-2023-01.webp",
     "thumbs": "img/mercedes-benz-a200-sedan-2023-thumbs.webp"
   },
   {
@@ -1135,7 +1146,8 @@
         "cap": "Panel de puerta"
       }
     ],
-    "card": "img/citroen-ds3-sport-chic-2016-01-card.webp",
+    "card": "img/citroen-ds3-sport-chic-2016-cover.webp",
+    "portada": "img/citroen-ds3-sport-chic-2016-01.webp",
     "thumbs": "img/citroen-ds3-sport-chic-2016-thumbs.webp"
   },
   {
@@ -1196,7 +1208,8 @@
         "cap": "Asiento trasero"
       }
     ],
-    "card": "img/peugeot-308-2013-01.webp"
+    "card": "img/peugeot-308-2013-cover.webp",
+    "portada": "img/peugeot-308-2013-01.webp"
   },
   {
     "slug": "ford-ranger-xl-usada-2025",
@@ -1287,7 +1300,8 @@
         "cap": "Panel de puerta"
       }
     ],
-    "card": "img/ford-ranger-xl-usada-2025-01-card.webp",
+    "card": "img/ford-ranger-xl-usada-2025-cover.webp",
+    "portada": "img/ford-ranger-xl-usada-2025-01.webp",
     "thumbs": "img/ford-ranger-xl-usada-2025-thumbs.webp"
   },
   {
@@ -1384,7 +1398,8 @@
         "cap": "Umbral Mercedes-Benz"
       }
     ],
-    "card": "img/mercedes-benz-c250-2017-01-card.webp",
+    "card": "img/mercedes-benz-c250-2017-cover.webp",
+    "portada": "img/mercedes-benz-c250-2017-01.webp",
     "thumbs": "img/mercedes-benz-c250-2017-thumbs.webp"
   },
   {
@@ -1476,7 +1491,8 @@
         "cap": "Panel de puerta"
       }
     ],
-    "card": "img/chery-tiggo-2011-01-card.webp",
+    "card": "img/chery-tiggo-2011-cover.webp",
+    "portada": "img/chery-tiggo-2011-01.webp",
     "thumbs": "img/chery-tiggo-2011-thumbs.webp"
   },
   {
@@ -1569,7 +1585,8 @@
       }
     ],
     "thumbs": "img/citroen-berlingo-2015-thumbs.webp",
-    "card": "img/citroen-berlingo-2015-01-card.webp"
+    "card": "img/citroen-berlingo-2015-cover.webp",
+    "portada": "img/citroen-berlingo-2015-01.webp"
   },
   {
     "slug": "peugeot-hoggar-2014",
@@ -1649,7 +1666,8 @@
       }
     ],
     "thumbs": "img/peugeot-hoggar-2014-thumbs.webp",
-    "card": "img/peugeot-hoggar-2014-01-card.webp"
+    "card": "img/peugeot-hoggar-2014-cover.webp",
+    "portada": "img/peugeot-hoggar-2014-01.webp"
   },
   {
     "slug": "ford-fiesta-sedan-2011",
@@ -1735,7 +1753,8 @@
       }
     ],
     "thumbs": "img/ford-fiesta-sedan-2011-thumbs.webp",
-    "card": "img/ford-fiesta-sedan-2011-01-card.webp"
+    "card": "img/ford-fiesta-sedan-2011-cover.webp",
+    "portada": "img/ford-fiesta-sedan-2011-01.webp"
   },
   {
     "slug": "benelli-tnt-300-2017",
@@ -1993,7 +2012,8 @@
       { "src": "img/volkswagen-tiguan-allspace-2018-14.webp", "cap": "Baúl y tercera fila rebatida" },
       { "src": "img/volkswagen-tiguan-allspace-2018-15.webp", "cap": "Panel de puerta" }
     ],
-    "card": "img/volkswagen-tiguan-allspace-2018-01-card.webp"
+    "card": "img/volkswagen-tiguan-allspace-2018-cover.webp",
+    "portada": "img/volkswagen-tiguan-allspace-2018-02.webp"
   },
   {
     "slug": "ford-ranger-xlt-v6-2026",
@@ -2039,7 +2059,8 @@
       { "src": "img/ford-ranger-xlt-v6-2026-08.webp", "cap": "Interior y tablero" },
       { "src": "img/ford-ranger-xlt-v6-2026-09.webp", "cap": "Pantalla y consola central" }
     ],
-    "card": "img/ford-ranger-xlt-v6-2026-01-card.webp"
+    "card": "img/ford-ranger-xlt-v6-2026-cover.webp",
+    "portada": "img/ford-ranger-xlt-v6-2026-01.webp"
   },
   {
     "slug": "ford-f150-raptor-2026",
@@ -2081,7 +2102,8 @@
       { "src": "img/ford-f150-raptor-2026-07.webp", "cap": "Interior y tablero" },
       { "src": "img/ford-f150-raptor-2026-08.webp", "cap": "Asientos delanteros" }
     ],
-    "card": "img/ford-f150-raptor-2026-01-card.webp"
+    "card": "img/ford-f150-raptor-2026-cover.webp",
+    "portada": "img/ford-f150-raptor-2026-01.webp"
   },
   {
     "slug": "peugeot-boxer-l3-2026",
@@ -2123,7 +2145,8 @@
       { "src": "img/peugeot-boxer-l3-2026-08.webp", "cap": "Cabina y puesto de manejo" },
       { "src": "img/peugeot-boxer-l3-2026-09.webp", "cap": "Cabina y asientos" }
     ],
-    "card": "img/peugeot-boxer-l3-2026-01-card.webp"
+    "card": "img/peugeot-boxer-l3-2026-cover.webp",
+    "portada": "img/peugeot-boxer-l3-2026-01.webp"
   },
   {
     "slug": "toyota-rav4-4wd-2009",
@@ -2175,7 +2198,8 @@
       { "src": "img/toyota-rav4-4wd-16.webp", "cap": "Baúl" },
       { "src": "img/toyota-rav4-4wd-17.webp", "cap": "Panel de puerta" }
     ],
-    "card": "img/toyota-rav4-4wd-01-card.webp"
+    "card": "img/toyota-rav4-4wd-2009-cover.webp",
+    "portada": "img/toyota-rav4-4wd-01.webp"
   },
   {
     "slug": "ford-territory-titanium-2026",
@@ -2216,7 +2240,8 @@
       { "src": "img/ford-territory-titanium-2026-07.webp", "cap": "Interior trasero" },
       { "src": "img/ford-territory-titanium-2026-11.webp", "cap": "Tablero y volante" }
     ],
-    "card": "img/ford-territory-titanium-2026-12.webp"
+    "card": "img/ford-territory-titanium-2026-cover.webp",
+    "portada": "img/ford-territory-titanium-2026-12.webp"
   },
   {
     "slug": "peugeot-208-0km",
@@ -2255,7 +2280,8 @@
       { "src": "img/peugeot-208-0km-12.webp", "cap": "Asientos traseros" },
       { "src": "img/peugeot-208-0km-13.webp", "cap": "Interior" }
     ],
-    "card": "img/peugeot-208-0km-03.webp"
+    "card": "img/peugeot-208-0km-cover.webp",
+    "portada": "img/peugeot-208-0km-02.webp"
   },
   {
     "slug": "nissan-frontier-2003",
@@ -2295,7 +2321,8 @@
       { "src": "img/nissan-frontier-2003-13.webp", "cap": "Interior" },
       { "src": "img/nissan-frontier-2003-14.webp", "cap": "Trasera con cartel Palotini Autos" }
     ],
-    "card": "img/nissan-frontier-2003-01-card.webp"
+    "card": "img/nissan-frontier-2003-cover.webp",
+    "portada": "img/nissan-frontier-2003-01.webp"
   },
   {
     "slug": "audi-a5-sportback-2024",
@@ -2336,6 +2363,7 @@
       { "src": "img/audi-a5-sportback-2024-13.webp", "cap": "Interior trasero" },
       { "src": "img/audi-a5-sportback-2024-14.webp", "cap": "Interior y butacas" }
     ],
-    "card": "img/audi-a5-sportback-2024-01-card.webp"
+    "card": "img/audi-a5-sportback-2024-cover.webp",
+    "portada": "img/audi-a5-sportback-2024-01.webp"
   }
 ]

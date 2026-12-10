@@ -22,6 +22,7 @@ export type Auto = {
   desc: string;
   equip: string[];
   fotos: Foto[];
+  portada?: string;
   card: string;
   thumbs?: string;
 };
@@ -45,6 +46,13 @@ export const getAuto = (slug: string) => AUTOS.find((a) => a.slug === slug);
 
 /** Las rutas del JSON son "img/x.webp"; en Next se sirven desde /public, así que van con "/" adelante. */
 export const img = (p: string) => (p.startsWith("/") || p.startsWith("http") ? p : "/" + p);
+
+export const fotosOrdenadas = (v: Auto): Foto[] => {
+  if (!v.portada) return v.fotos;
+  const index = v.fotos.findIndex((foto) => foto.src === v.portada);
+  if (index < 0) throw new Error(`La portada ${v.portada} no pertenece a ${v.slug}`);
+  return index === 0 ? v.fotos : [v.fotos[index], ...v.fotos.slice(0, index), ...v.fotos.slice(index + 1)];
+};
 
 export const waLink = (m: string) => "https://wa.me/" + WA + "?text=" + encodeURIComponent(m);
 export const msgFor = (v: Auto) => `¡Hola! Me interesa la ${v.titulo} (${v.anio}, ${v.km}). Ref: ${v.slug}`;

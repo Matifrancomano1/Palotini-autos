@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { type Auto, img, msgFor, pad, similares, waLink } from "@/lib/autos";
+import { type Auto, fotosOrdenadas, img, msgFor, pad, similares, waLink } from "@/lib/autos";
 
 type Props = {
   auto: Auto;
@@ -16,7 +16,8 @@ export default function FichaAuto({ auto: v, onWant, onSimilar }: Props) {
   const track = useRef<HTMLDivElement>(null);
   const [i, setI] = useState(0);
   const [copiado, setCopiado] = useState<string | null>(null);
-  const total = v.fotos.length;
+  const fotos = fotosOrdenadas(v);
+  const total = fotos.length;
 
   const go = (n: number) => {
     const t = track.current;
@@ -60,7 +61,7 @@ export default function FichaAuto({ auto: v, onWant, onSimilar }: Props) {
         <div className="gal">
           <div className="stage">
             <div className="track" ref={track} onScroll={onScroll}>
-              {v.fotos.map((f, n) => (
+              {fotos.map((f, n) => (
                 <figure key={f.src}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img className="bg" src={img(f.src)} alt="" aria-hidden="true" loading={Math.abs(n - i) > 2 ? "lazy" : "eager"} />
@@ -74,14 +75,14 @@ export default function FichaAuto({ auto: v, onWant, onSimilar }: Props) {
             <span className="cnt">{pad(i + 1)} / {pad(total)}</span>
           </div>
           <div className="thumbs">
-            {v.fotos.map((f, n) => (
+            {fotos.map((f, n) => (
               <button key={f.src} onClick={() => go(n)} aria-label={`Foto ${n + 1}`} aria-current={n === i}>
                 {v.thumbs ? (
                   <span
                     className="tsp"
                     style={{
                       backgroundImage: `url('${img(v.thumbs)}')`,
-                      backgroundPosition: `${total > 1 ? (n * 100) / (total - 1) : 0}% 0`,
+                      backgroundPosition: `${total > 1 ? (v.fotos.findIndex((foto) => foto.src === f.src) * 100) / (total - 1) : 0}% 0`,
                       backgroundSize: `${total * 100}% 100%`,
                     }}
                   />
