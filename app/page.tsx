@@ -12,28 +12,7 @@ export default function Home() {
       <Header />
 
       <section className="hero" id="inicio">
-        <div className="hero-cars" aria-label="Peugeot 208 y Ford Territory, unidades 0 km">
-          <figure className="hero-car hero-peugeot">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/img/peugeot-208-0km-02.webp"
-              alt="Peugeot 208 0 km en vista 3/4"
-              fetchPriority="high"
-              decoding="async"
-            />
-            <figcaption>Peugeot 208</figcaption>
-          </figure>
-          <figure className="hero-car hero-territory">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/img/ford-territory-titanium-2026-10.webp"
-              alt="Ford Territory Titanium 0 km en vista 3/4"
-              fetchPriority="high"
-              decoding="async"
-            />
-            <figcaption>Ford Territory</figcaption>
-          </figure>
-        </div>
+        <div className="hero-showroom" role="img" aria-label="Vehículo exhibido en el salón Palotini Autos" />
         <div className="wrap">
           <div className="dot">Palotini Autos · Necochea</div>
           <h1 className="disp">Encontrá<br />tu próximo<br /><em>auto.</em></h1>
