@@ -1,5 +1,142 @@
 [
   {
+    "slug": "renault-duster-2013",
+    "titulo": "Renault Duster Luxe 2.0 4x4 NAV",
+    "marca": "Renault",
+    "modelo": "Duster Luxe",
+    "anio": "2013",
+    "km": "200.000 km",
+    "comb": "Nafta",
+    "motor": "2.0",
+    "caja": "Manual",
+    "trac": "4x4",
+    "color": "Verde oliva",
+    "carro": "Todo terreno",
+    "cat": "suv",
+    "cond": "Usado",
+    "precio": null,
+    "desc": "Renault Duster Luxe 2.0 4x4 NAV 2013, uso privado y 200.000 km. Todo terreno con tracción 4x4, caja manual y equipamiento cómodo para ciudad y ruta. Incluye pantalla táctil Media Nav, aire acondicionado, levantavidrios eléctricos, barras de techo y llantas de aleación.",
+    "equip": [
+      "Motor 2.0",
+      "Caja manual",
+      "Tracción 4x4 con selector de modos",
+      "Pantalla táctil Media Nav",
+      "Aire acondicionado",
+      "Levantavidrios eléctricos en las 4 puertas",
+      "Faros antiniebla",
+      "Barras de techo",
+      "Llantas de aleación"
+    ],
+    "fotos": [
+      {
+        "src": "img/renault-duster-2013-01.webp",
+        "cap": "Frente 3/4"
+      },
+      {
+        "src": "img/renault-duster-2013-02.webp",
+        "cap": "Frente"
+      },
+      {
+        "src": "img/renault-duster-2013-03.webp",
+        "cap": "Lateral izquierdo"
+      },
+      {
+        "src": "img/renault-duster-2013-04.webp",
+        "cap": "Trasera derecha"
+      },
+      {
+        "src": "img/renault-duster-2013-05.webp",
+        "cap": "Trasera izquierda"
+      },
+      {
+        "src": "img/renault-duster-2013-06.webp",
+        "cap": "Trasera"
+      },
+      {
+        "src": "img/renault-duster-2013-07.webp",
+        "cap": "Tablero"
+      },
+      {
+        "src": "img/renault-duster-2013-08.webp",
+        "cap": "Volante"
+      },
+      {
+        "src": "img/renault-duster-2013-09.webp",
+        "cap": "Asientos delanteros"
+      },
+      {
+        "src": "img/renault-duster-2013-10.webp",
+        "cap": "Asientos traseros"
+      },
+      {
+        "src": "img/renault-duster-2013-11.webp",
+        "cap": "Puerta"
+      },
+      {
+        "src": "img/renault-duster-2013-12.webp",
+        "cap": "Baúl"
+      }
+    ],
+    "card": "img/renault-duster-2013-cover.webp",
+    "portada": "img/renault-duster-2013-01.webp"
+  },
+  {
+    "slug": "ford-f150-raptor-2020",
+    "titulo": "Ford F-150 Raptor 3.5 V6 EcoBoost 4x4 AT",
+    "marca": "Ford",
+    "modelo": "F-150 Raptor",
+    "anio": "2020",
+    "km": "26.000 km",
+    "comb": "Nafta",
+    "motor": "3.5 V6 EcoBoost",
+    "caja": "Automática",
+    "trac": "4x4",
+    "color": "Gris oscuro",
+    "carro": "Pick-up cabina doble",
+    "cat": "pickup",
+    "cond": "Usado",
+    "precio": null,
+    "desc": "Ford F-150 Raptor 3.5L V6 EcoBoost 2020 importada de Estados Unidos, uso privado y 26.000 km. Pick-up cabina doble con tracción 4x4 y caja automática, equipada con neumáticos BFGoodrich All-Terrain, estribos laterales y zócalos Ford Performance.",
+    "equip": [
+      "Motor 3.5 V6 EcoBoost biturbo",
+      "Caja automática",
+      "Tracción 4x4",
+      "Cubiertas BFGoodrich All-Terrain T/A KO2",
+      "Estribos laterales",
+      "Zócalos Ford Performance",
+      "Memorias en la puerta del conductor (3 posiciones)",
+      "Levantavidrios y espejos eléctricos"
+    ],
+    "fotos": [
+      {
+        "src": "img/ford-f150-raptor-2020-01.webp",
+        "cap": "Frente 3/4"
+      },
+      {
+        "src": "img/ford-f150-raptor-2020-02.webp",
+        "cap": "Frente"
+      },
+      {
+        "src": "img/ford-f150-raptor-2020-03.webp",
+        "cap": "Detalle óptica"
+      },
+      {
+        "src": "img/ford-f150-raptor-2020-04.webp",
+        "cap": "Rueda"
+      },
+      {
+        "src": "img/ford-f150-raptor-2020-05.webp",
+        "cap": "Puerta"
+      },
+      {
+        "src": "img/ford-f150-raptor-2020-06.webp",
+        "cap": "Zócalo Ford Performance"
+      }
+    ],
+    "card": "img/ford-f150-raptor-2020-cover.webp",
+    "portada": "img/ford-f150-raptor-2020-01.webp"
+  },
+  {
     "slug": "ford-ranger-raptor-2025",
     "titulo": "Ford Ranger Raptor 3.0 V6 4x4 AT10",
     "marca": "Ford",
@@ -1828,73 +1965,6 @@
     "thumbs": "img/benelli-tnt-300-2017-thumbs.webp"
   },
   {
-    "slug": "honda-xr250-tornado-2021",
-    "titulo": "Honda XR250 Tornado",
-    "marca": "Honda",
-    "modelo": "XR250 Tornado",
-    "anio": "2021",
-    "km": "10.800 km",
-    "comb": "Nafta",
-    "motor": "250 cc monocilíndrico 4T",
-    "caja": "Manual 6 vel.",
-    "trac": "Trasera (cadena)",
-    "color": "Rojo y blanco",
-    "carro": "Moto enduro / doble propósito",
-    "cat": "moto",
-    "cond": "Usado",
-    "precio": null,
-    "desc": "Honda XR250 Tornado 2021 con solo 10.800 km, en rojo y blanco. La doble propósito más elegida de Argentina: motor monocilíndrico de 250 cc confiable y económico, caja de 6 velocidades y arranque eléctrico. Sirve para la ciudad, la ruta y el campo. Tiene freno a disco delantero, suspensión trasera Pro-Link, protector de disco, cubre manubrio y funda de asiento Honda. Consultá por financiación y permuta.",
-    "equip": [
-      "Motor monocilíndrico de 250 cc, 4 tiempos, refrigerado por aire",
-      "Caja manual de 6 velocidades y transmisión final a cadena",
-      "Arranque eléctrico",
-      "Freno a disco delantero y tambor trasero",
-      "Horquilla delantera con fuelles y suspensión trasera Pro-Link",
-      "Ruedas con rayos y llantas de aluminio, neumáticos de uso mixto",
-      "Tablero digital",
-      "Cubre óptica delantero y guardabarros altos",
-      "Protector de disco delantero",
-      "Cubre manubrio y funda de asiento Honda",
-      "Manijas traseras para el acompañante"
-    ],
-    "fotos": [
-      {
-        "src": "img/honda-xr250-tornado-2021-01.webp",
-        "cap": "Lateral derecho 3/4"
-      },
-      {
-        "src": "img/honda-xr250-tornado-2021-02.webp",
-        "cap": "Frente con cubre óptica"
-      },
-      {
-        "src": "img/honda-xr250-tornado-2021-03.webp",
-        "cap": "Trasera 3/4 izquierda"
-      },
-      {
-        "src": "img/honda-xr250-tornado-2021-04.webp",
-        "cap": "Horquilla con fuelles y protector de disco"
-      },
-      {
-        "src": "img/honda-xr250-tornado-2021-05.webp",
-        "cap": "Motor 250 cc y tanque"
-      },
-      {
-        "src": "img/honda-xr250-tornado-2021-06.webp",
-        "cap": "Motor, chasis y amortiguador Pro-Link"
-      },
-      {
-        "src": "img/honda-xr250-tornado-2021-07.webp",
-        "cap": "Asiento Honda y manijas traseras"
-      },
-      {
-        "src": "img/honda-xr250-tornado-2021-08.webp",
-        "cap": "Tablero digital y manubrio"
-      }
-    ],
-    "card": "img/honda-xr250-tornado-2021-01-card.webp",
-    "thumbs": "img/honda-xr250-tornado-2021-thumbs.webp"
-  },
-  {
     "slug": "yamaha-fz25-2025",
     "titulo": "Yamaha FZ25 ABS",
     "marca": "Yamaha",
@@ -1996,21 +2066,66 @@
       "Tapizado de tela"
     ],
     "fotos": [
-      { "src": "img/volkswagen-tiguan-allspace-2018-01.webp", "cap": "Frente" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-02.webp", "cap": "3/4 delantero derecho" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-03.webp", "cap": "3/4 delantero izquierdo" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-04.webp", "cap": "3/4 trasero" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-05.webp", "cap": "Lateral trasero" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-06.webp", "cap": "Trasera" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-07.webp", "cap": "Llanta de 17 pulgadas" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-08.webp", "cap": "Tablero completo" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-09.webp", "cap": "Volante multifunción" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-10.webp", "cap": "Consola central y caja DSG" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-11.webp", "cap": "Interior lateral" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-12.webp", "cap": "Asientos delanteros" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-13.webp", "cap": "Asientos traseros" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-14.webp", "cap": "Baúl y tercera fila rebatida" },
-      { "src": "img/volkswagen-tiguan-allspace-2018-15.webp", "cap": "Panel de puerta" }
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-01.webp",
+        "cap": "Frente"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-02.webp",
+        "cap": "3/4 delantero derecho"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-03.webp",
+        "cap": "3/4 delantero izquierdo"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-04.webp",
+        "cap": "3/4 trasero"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-05.webp",
+        "cap": "Lateral trasero"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-06.webp",
+        "cap": "Trasera"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-07.webp",
+        "cap": "Llanta de 17 pulgadas"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-08.webp",
+        "cap": "Tablero completo"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-09.webp",
+        "cap": "Volante multifunción"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-10.webp",
+        "cap": "Consola central y caja DSG"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-11.webp",
+        "cap": "Interior lateral"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-12.webp",
+        "cap": "Asientos delanteros"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-13.webp",
+        "cap": "Asientos traseros"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-14.webp",
+        "cap": "Baúl y tercera fila rebatida"
+      },
+      {
+        "src": "img/volkswagen-tiguan-allspace-2018-15.webp",
+        "cap": "Panel de puerta"
+      }
     ],
     "card": "img/volkswagen-tiguan-allspace-2018-cover.webp",
     "portada": "img/volkswagen-tiguan-allspace-2018-02.webp"
@@ -2049,15 +2164,42 @@
       "Llantas de aleación con cubiertas Bridgestone Dueler A/T"
     ],
     "fotos": [
-      { "src": "img/ford-ranger-xlt-v6-2026-01.webp", "cap": "3/4 delantero derecho" },
-      { "src": "img/ford-ranger-xlt-v6-2026-02.webp", "cap": "Frente" },
-      { "src": "img/ford-ranger-xlt-v6-2026-03.webp", "cap": "3/4 delantero izquierdo" },
-      { "src": "img/ford-ranger-xlt-v6-2026-04.webp", "cap": "3/4 trasero derecho" },
-      { "src": "img/ford-ranger-xlt-v6-2026-05.webp", "cap": "Trasera" },
-      { "src": "img/ford-ranger-xlt-v6-2026-06.webp", "cap": "3/4 trasero izquierdo" },
-      { "src": "img/ford-ranger-xlt-v6-2026-07.webp", "cap": "Llanta y cubierta A/T" },
-      { "src": "img/ford-ranger-xlt-v6-2026-08.webp", "cap": "Interior y tablero" },
-      { "src": "img/ford-ranger-xlt-v6-2026-09.webp", "cap": "Pantalla y consola central" }
+      {
+        "src": "img/ford-ranger-xlt-v6-2026-01.webp",
+        "cap": "3/4 delantero derecho"
+      },
+      {
+        "src": "img/ford-ranger-xlt-v6-2026-02.webp",
+        "cap": "Frente"
+      },
+      {
+        "src": "img/ford-ranger-xlt-v6-2026-03.webp",
+        "cap": "3/4 delantero izquierdo"
+      },
+      {
+        "src": "img/ford-ranger-xlt-v6-2026-04.webp",
+        "cap": "3/4 trasero derecho"
+      },
+      {
+        "src": "img/ford-ranger-xlt-v6-2026-05.webp",
+        "cap": "Trasera"
+      },
+      {
+        "src": "img/ford-ranger-xlt-v6-2026-06.webp",
+        "cap": "3/4 trasero izquierdo"
+      },
+      {
+        "src": "img/ford-ranger-xlt-v6-2026-07.webp",
+        "cap": "Llanta y cubierta A/T"
+      },
+      {
+        "src": "img/ford-ranger-xlt-v6-2026-08.webp",
+        "cap": "Interior y tablero"
+      },
+      {
+        "src": "img/ford-ranger-xlt-v6-2026-09.webp",
+        "cap": "Pantalla y consola central"
+      }
     ],
     "card": "img/ford-ranger-xlt-v6-2026-cover.webp",
     "portada": "img/ford-ranger-xlt-v6-2026-01.webp"
@@ -2093,14 +2235,38 @@
       "Llantas negras con cubiertas BFGoodrich All-Terrain T/A KO3"
     ],
     "fotos": [
-      { "src": "img/ford-f150-raptor-2026-01.webp", "cap": "3/4 delantero derecho" },
-      { "src": "img/ford-f150-raptor-2026-02.webp", "cap": "Frente" },
-      { "src": "img/ford-f150-raptor-2026-03.webp", "cap": "3/4 delantero izquierdo" },
-      { "src": "img/ford-f150-raptor-2026-04.webp", "cap": "3/4 trasero" },
-      { "src": "img/ford-f150-raptor-2026-05.webp", "cap": "Trasera" },
-      { "src": "img/ford-f150-raptor-2026-06.webp", "cap": "Detalle gráfico RAPTOR" },
-      { "src": "img/ford-f150-raptor-2026-07.webp", "cap": "Interior y tablero" },
-      { "src": "img/ford-f150-raptor-2026-08.webp", "cap": "Asientos delanteros" }
+      {
+        "src": "img/ford-f150-raptor-2026-01.webp",
+        "cap": "3/4 delantero derecho"
+      },
+      {
+        "src": "img/ford-f150-raptor-2026-02.webp",
+        "cap": "Frente"
+      },
+      {
+        "src": "img/ford-f150-raptor-2026-03.webp",
+        "cap": "3/4 delantero izquierdo"
+      },
+      {
+        "src": "img/ford-f150-raptor-2026-04.webp",
+        "cap": "3/4 trasero"
+      },
+      {
+        "src": "img/ford-f150-raptor-2026-05.webp",
+        "cap": "Trasera"
+      },
+      {
+        "src": "img/ford-f150-raptor-2026-06.webp",
+        "cap": "Detalle gráfico RAPTOR"
+      },
+      {
+        "src": "img/ford-f150-raptor-2026-07.webp",
+        "cap": "Interior y tablero"
+      },
+      {
+        "src": "img/ford-f150-raptor-2026-08.webp",
+        "cap": "Asientos delanteros"
+      }
     ],
     "card": "img/ford-f150-raptor-2026-cover.webp",
     "portada": "img/ford-f150-raptor-2026-01.webp"
@@ -2135,15 +2301,42 @@
       "Tapizado de tela"
     ],
     "fotos": [
-      { "src": "img/peugeot-boxer-l3-2026-01.webp", "cap": "3/4 delantero derecho" },
-      { "src": "img/peugeot-boxer-l3-2026-02.webp", "cap": "Frente" },
-      { "src": "img/peugeot-boxer-l3-2026-03.webp", "cap": "3/4 delantero izquierdo" },
-      { "src": "img/peugeot-boxer-l3-2026-04.webp", "cap": "Lateral izquierdo" },
-      { "src": "img/peugeot-boxer-l3-2026-05.webp", "cap": "3/4 trasero derecho" },
-      { "src": "img/peugeot-boxer-l3-2026-06.webp", "cap": "Trasera" },
-      { "src": "img/peugeot-boxer-l3-2026-07.webp", "cap": "Caja de carga" },
-      { "src": "img/peugeot-boxer-l3-2026-08.webp", "cap": "Cabina y puesto de manejo" },
-      { "src": "img/peugeot-boxer-l3-2026-09.webp", "cap": "Cabina y asientos" }
+      {
+        "src": "img/peugeot-boxer-l3-2026-01.webp",
+        "cap": "3/4 delantero derecho"
+      },
+      {
+        "src": "img/peugeot-boxer-l3-2026-02.webp",
+        "cap": "Frente"
+      },
+      {
+        "src": "img/peugeot-boxer-l3-2026-03.webp",
+        "cap": "3/4 delantero izquierdo"
+      },
+      {
+        "src": "img/peugeot-boxer-l3-2026-04.webp",
+        "cap": "Lateral izquierdo"
+      },
+      {
+        "src": "img/peugeot-boxer-l3-2026-05.webp",
+        "cap": "3/4 trasero derecho"
+      },
+      {
+        "src": "img/peugeot-boxer-l3-2026-06.webp",
+        "cap": "Trasera"
+      },
+      {
+        "src": "img/peugeot-boxer-l3-2026-07.webp",
+        "cap": "Caja de carga"
+      },
+      {
+        "src": "img/peugeot-boxer-l3-2026-08.webp",
+        "cap": "Cabina y puesto de manejo"
+      },
+      {
+        "src": "img/peugeot-boxer-l3-2026-09.webp",
+        "cap": "Cabina y asientos"
+      }
     ],
     "card": "img/peugeot-boxer-l3-2026-cover.webp",
     "portada": "img/peugeot-boxer-l3-2026-01.webp"
@@ -2180,23 +2373,74 @@
       "Vidrios polarizados"
     ],
     "fotos": [
-      { "src": "img/toyota-rav4-4wd-01.webp", "cap": "3/4 delantero derecho" },
-      { "src": "img/toyota-rav4-4wd-02.webp", "cap": "3/4 delantero izquierdo" },
-      { "src": "img/toyota-rav4-4wd-03.webp", "cap": "Frente" },
-      { "src": "img/toyota-rav4-4wd-04.webp", "cap": "3/4 trasero izquierdo" },
-      { "src": "img/toyota-rav4-4wd-05.webp", "cap": "3/4 trasero derecho" },
-      { "src": "img/toyota-rav4-4wd-06.webp", "cap": "Trasera" },
-      { "src": "img/toyota-rav4-4wd-07.webp", "cap": "Llanta de 17 pulgadas" },
-      { "src": "img/toyota-rav4-4wd-08.webp", "cap": "Tablero completo" },
-      { "src": "img/toyota-rav4-4wd-09.webp", "cap": "Volante" },
-      { "src": "img/toyota-rav4-4wd-10.webp", "cap": "Consola central y climatizador" },
-      { "src": "img/toyota-rav4-4wd-11.webp", "cap": "Puesto de manejo" },
-      { "src": "img/toyota-rav4-4wd-12.webp", "cap": "Interior lateral" },
-      { "src": "img/toyota-rav4-4wd-13.webp", "cap": "Interior con techo solar" },
-      { "src": "img/toyota-rav4-4wd-14.webp", "cap": "Asientos delanteros" },
-      { "src": "img/toyota-rav4-4wd-15.webp", "cap": "Asientos traseros" },
-      { "src": "img/toyota-rav4-4wd-16.webp", "cap": "Baúl" },
-      { "src": "img/toyota-rav4-4wd-17.webp", "cap": "Panel de puerta" }
+      {
+        "src": "img/toyota-rav4-4wd-01.webp",
+        "cap": "3/4 delantero derecho"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-02.webp",
+        "cap": "3/4 delantero izquierdo"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-03.webp",
+        "cap": "Frente"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-04.webp",
+        "cap": "3/4 trasero izquierdo"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-05.webp",
+        "cap": "3/4 trasero derecho"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-06.webp",
+        "cap": "Trasera"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-07.webp",
+        "cap": "Llanta de 17 pulgadas"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-08.webp",
+        "cap": "Tablero completo"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-09.webp",
+        "cap": "Volante"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-10.webp",
+        "cap": "Consola central y climatizador"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-11.webp",
+        "cap": "Puesto de manejo"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-12.webp",
+        "cap": "Interior lateral"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-13.webp",
+        "cap": "Interior con techo solar"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-14.webp",
+        "cap": "Asientos delanteros"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-15.webp",
+        "cap": "Asientos traseros"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-16.webp",
+        "cap": "Baúl"
+      },
+      {
+        "src": "img/toyota-rav4-4wd-17.webp",
+        "cap": "Panel de puerta"
+      }
     ],
     "card": "img/toyota-rav4-4wd-2009-cover.webp",
     "portada": "img/toyota-rav4-4wd-01.webp"
@@ -2226,15 +2470,42 @@
       "Llantas de aleación"
     ],
     "fotos": [
-      { "src": "img/volkswagen-suran-2009-01.webp", "cap": "Frente 3/4" },
-      { "src": "img/volkswagen-suran-2009-02.webp", "cap": "Foto exterior 2" },
-      { "src": "img/volkswagen-suran-2009-03.webp", "cap": "Foto exterior 3" },
-      { "src": "img/volkswagen-suran-2009-04.webp", "cap": "Foto exterior 4" },
-      { "src": "img/volkswagen-suran-2009-05.webp", "cap": "Foto exterior 5" },
-      { "src": "img/volkswagen-suran-2009-06.webp", "cap": "Foto exterior 6" },
-      { "src": "img/volkswagen-suran-2009-07.webp", "cap": "Interior" },
-      { "src": "img/volkswagen-suran-2009-08.webp", "cap": "Puesto de manejo" },
-      { "src": "img/volkswagen-suran-2009-09.webp", "cap": "Detalle interior" }
+      {
+        "src": "img/volkswagen-suran-2009-01.webp",
+        "cap": "Frente 3/4"
+      },
+      {
+        "src": "img/volkswagen-suran-2009-02.webp",
+        "cap": "Foto exterior 2"
+      },
+      {
+        "src": "img/volkswagen-suran-2009-03.webp",
+        "cap": "Foto exterior 3"
+      },
+      {
+        "src": "img/volkswagen-suran-2009-04.webp",
+        "cap": "Foto exterior 4"
+      },
+      {
+        "src": "img/volkswagen-suran-2009-05.webp",
+        "cap": "Foto exterior 5"
+      },
+      {
+        "src": "img/volkswagen-suran-2009-06.webp",
+        "cap": "Foto exterior 6"
+      },
+      {
+        "src": "img/volkswagen-suran-2009-07.webp",
+        "cap": "Interior"
+      },
+      {
+        "src": "img/volkswagen-suran-2009-08.webp",
+        "cap": "Puesto de manejo"
+      },
+      {
+        "src": "img/volkswagen-suran-2009-09.webp",
+        "cap": "Detalle interior"
+      }
     ],
     "card": "img/volkswagen-suran-2009-cover.webp",
     "portada": "img/volkswagen-suran-2009-01.webp"
@@ -2264,57 +2535,45 @@
       "Tapizado de tela"
     ],
     "fotos": [
-      { "src": "img/volkswagen-gol-2015-01.webp", "cap": "Frente 3/4" },
-      { "src": "img/volkswagen-gol-2015-02.webp", "cap": "Frente" },
-      { "src": "img/volkswagen-gol-2015-03.webp", "cap": "Frente 3/4" },
-      { "src": "img/volkswagen-gol-2015-04.webp", "cap": "Volante" },
-      { "src": "img/volkswagen-gol-2015-05.webp", "cap": "Trasera lateral" },
-      { "src": "img/volkswagen-gol-2015-06.webp", "cap": "Trasera" },
-      { "src": "img/volkswagen-gol-2015-07.webp", "cap": "Tablero" },
-      { "src": "img/volkswagen-gol-2015-08.webp", "cap": "Consola" },
-      { "src": "img/volkswagen-gol-2015-09.webp", "cap": "Asientos" }
+      {
+        "src": "img/volkswagen-gol-2015-01.webp",
+        "cap": "Frente 3/4"
+      },
+      {
+        "src": "img/volkswagen-gol-2015-02.webp",
+        "cap": "Frente"
+      },
+      {
+        "src": "img/volkswagen-gol-2015-03.webp",
+        "cap": "Frente 3/4"
+      },
+      {
+        "src": "img/volkswagen-gol-2015-04.webp",
+        "cap": "Volante"
+      },
+      {
+        "src": "img/volkswagen-gol-2015-05.webp",
+        "cap": "Trasera lateral"
+      },
+      {
+        "src": "img/volkswagen-gol-2015-06.webp",
+        "cap": "Trasera"
+      },
+      {
+        "src": "img/volkswagen-gol-2015-07.webp",
+        "cap": "Tablero"
+      },
+      {
+        "src": "img/volkswagen-gol-2015-08.webp",
+        "cap": "Consola"
+      },
+      {
+        "src": "img/volkswagen-gol-2015-09.webp",
+        "cap": "Asientos"
+      }
     ],
     "card": "img/volkswagen-gol-2015-cover.webp",
     "portada": "img/volkswagen-gol-2015-01.webp"
-  },
-  {
-    "slug": "nissan-kicks-2023",
-    "titulo": "Nissan Kicks 1.6",
-    "marca": "Nissan",
-    "modelo": "Kicks",
-    "anio": "2023",
-    "km": "42.000 km",
-    "comb": "Nafta",
-    "motor": "1.6",
-    "caja": "Manual",
-    "trac": "Delantera",
-    "color": "Gris metalizado",
-    "carro": "SUV",
-    "cat": "suv",
-    "cond": "Usado",
-    "precio": null,
-    "desc": "Nissan Kicks 2023 con 42.000 km y caja manual. Terminación en gris metalizado, con pantalla multimedia, volante multifunción, arranque por botón y sensores de estacionamiento.",
-    "equip": [
-      "Caja manual",
-      "Color gris metalizado",
-      "Pantalla multimedia",
-      "Volante multifunción",
-      "Arranque por botón",
-      "Sensores de estacionamiento"
-    ],
-    "fotos": [
-      { "src": "img/nissan-kicks-2023-01.webp", "cap": "Frente 3/4" },
-      { "src": "img/nissan-kicks-2023-02.webp", "cap": "Frente 3/4 opuesto" },
-      { "src": "img/nissan-kicks-2023-03.webp", "cap": "Trasera" },
-      { "src": "img/nissan-kicks-2023-04.webp", "cap": "Lateral" },
-      { "src": "img/nissan-kicks-2023-05.webp", "cap": "Volante y tablero" },
-      { "src": "img/nissan-kicks-2023-06.webp", "cap": "Consola central" },
-      { "src": "img/nissan-kicks-2023-07.webp", "cap": "Asientos delanteros" },
-      { "src": "img/nissan-kicks-2023-08.webp", "cap": "Asientos traseros" },
-      { "src": "img/nissan-kicks-2023-09.webp", "cap": "Comandos de puerta" }
-    ],
-    "card": "img/nissan-kicks-2023-cover.webp",
-    "portada": "img/nissan-kicks-2023-01.webp"
   },
   {
     "slug": "ford-territory-titanium-2026",
@@ -2343,18 +2602,54 @@
       "Tapizado premium bitono"
     ],
     "fotos": [
-      { "src": "img/ford-territory-titanium-2026-12.webp", "cap": "Frente 3/4" },
-      { "src": "img/ford-territory-titanium-2026-09.webp", "cap": "Frente" },
-      { "src": "img/ford-territory-titanium-2026-10.webp", "cap": "Frente 3/4" },
-      { "src": "img/ford-territory-titanium-2026-06.webp", "cap": "Trasera 3/4" },
-      { "src": "img/ford-territory-titanium-2026-08.webp", "cap": "Lateral y trasera" },
-      { "src": "img/ford-territory-titanium-2026-01.webp", "cap": "Trasera" },
-      { "src": "img/ford-territory-titanium-2026-02.webp", "cap": "Interior y puesto de manejo" },
-      { "src": "img/ford-territory-titanium-2026-03.webp", "cap": "Tablero y consola central" },
-      { "src": "img/ford-territory-titanium-2026-04.webp", "cap": "Tablero digital" },
-      { "src": "img/ford-territory-titanium-2026-05.webp", "cap": "Asientos traseros" },
-      { "src": "img/ford-territory-titanium-2026-07.webp", "cap": "Interior trasero" },
-      { "src": "img/ford-territory-titanium-2026-11.webp", "cap": "Tablero y volante" }
+      {
+        "src": "img/ford-territory-titanium-2026-12.webp",
+        "cap": "Frente 3/4"
+      },
+      {
+        "src": "img/ford-territory-titanium-2026-09.webp",
+        "cap": "Frente"
+      },
+      {
+        "src": "img/ford-territory-titanium-2026-10.webp",
+        "cap": "Frente 3/4"
+      },
+      {
+        "src": "img/ford-territory-titanium-2026-06.webp",
+        "cap": "Trasera 3/4"
+      },
+      {
+        "src": "img/ford-territory-titanium-2026-08.webp",
+        "cap": "Lateral y trasera"
+      },
+      {
+        "src": "img/ford-territory-titanium-2026-01.webp",
+        "cap": "Trasera"
+      },
+      {
+        "src": "img/ford-territory-titanium-2026-02.webp",
+        "cap": "Interior y puesto de manejo"
+      },
+      {
+        "src": "img/ford-territory-titanium-2026-03.webp",
+        "cap": "Tablero y consola central"
+      },
+      {
+        "src": "img/ford-territory-titanium-2026-04.webp",
+        "cap": "Tablero digital"
+      },
+      {
+        "src": "img/ford-territory-titanium-2026-05.webp",
+        "cap": "Asientos traseros"
+      },
+      {
+        "src": "img/ford-territory-titanium-2026-07.webp",
+        "cap": "Interior trasero"
+      },
+      {
+        "src": "img/ford-territory-titanium-2026-11.webp",
+        "cap": "Tablero y volante"
+      }
     ],
     "card": "img/ford-territory-titanium-2026-cover.webp",
     "portada": "img/ford-territory-titanium-2026-12.webp"
@@ -2382,63 +2677,61 @@
       "Versión y equipamiento a confirmar"
     ],
     "fotos": [
-      { "src": "img/peugeot-208-0km-03.webp", "cap": "Frente 3/4 desde el otro lado" },
-      { "src": "img/peugeot-208-0km-01.webp", "cap": "Frente con cartel Palotini Autos" },
-      { "src": "img/peugeot-208-0km-02.webp", "cap": "Frente 3/4" },
-      { "src": "img/peugeot-208-0km-04.webp", "cap": "Interior y puesto de manejo" },
-      { "src": "img/peugeot-208-0km-05.webp", "cap": "Volante y tablero" },
-      { "src": "img/peugeot-208-0km-06.webp", "cap": "Lateral" },
-      { "src": "img/peugeot-208-0km-07.webp", "cap": "Consola central" },
-      { "src": "img/peugeot-208-0km-08.webp", "cap": "Trasera" },
-      { "src": "img/peugeot-208-0km-09.webp", "cap": "Trasera 3/4" },
-      { "src": "img/peugeot-208-0km-10.webp", "cap": "Lateral trasero" },
-      { "src": "img/peugeot-208-0km-11.webp", "cap": "Interior trasero" },
-      { "src": "img/peugeot-208-0km-12.webp", "cap": "Asientos traseros" },
-      { "src": "img/peugeot-208-0km-13.webp", "cap": "Interior" }
+      {
+        "src": "img/peugeot-208-0km-03.webp",
+        "cap": "Frente 3/4 desde el otro lado"
+      },
+      {
+        "src": "img/peugeot-208-0km-01.webp",
+        "cap": "Frente con cartel Palotini Autos"
+      },
+      {
+        "src": "img/peugeot-208-0km-02.webp",
+        "cap": "Frente 3/4"
+      },
+      {
+        "src": "img/peugeot-208-0km-04.webp",
+        "cap": "Interior y puesto de manejo"
+      },
+      {
+        "src": "img/peugeot-208-0km-05.webp",
+        "cap": "Volante y tablero"
+      },
+      {
+        "src": "img/peugeot-208-0km-06.webp",
+        "cap": "Lateral"
+      },
+      {
+        "src": "img/peugeot-208-0km-07.webp",
+        "cap": "Consola central"
+      },
+      {
+        "src": "img/peugeot-208-0km-08.webp",
+        "cap": "Trasera"
+      },
+      {
+        "src": "img/peugeot-208-0km-09.webp",
+        "cap": "Trasera 3/4"
+      },
+      {
+        "src": "img/peugeot-208-0km-10.webp",
+        "cap": "Lateral trasero"
+      },
+      {
+        "src": "img/peugeot-208-0km-11.webp",
+        "cap": "Interior trasero"
+      },
+      {
+        "src": "img/peugeot-208-0km-12.webp",
+        "cap": "Asientos traseros"
+      },
+      {
+        "src": "img/peugeot-208-0km-13.webp",
+        "cap": "Interior"
+      }
     ],
     "card": "img/peugeot-208-0km-cover.webp",
     "portada": "img/peugeot-208-0km-02.webp"
-  },
-  {
-    "slug": "nissan-frontier-2003",
-    "titulo": "Nissan Frontier 2003",
-    "marca": "Nissan",
-    "modelo": "Frontier",
-    "anio": "2003",
-    "km": "394.000 km",
-    "comb": "A confirmar",
-    "motor": "A confirmar",
-    "caja": "A confirmar",
-    "trac": "A confirmar",
-    "color": "Gris plata",
-    "carro": "Pick-up",
-    "cat": "pickup",
-    "cond": "Usado",
-    "precio": null,
-    "desc": "Nissan Frontier 2003 con 394.000 km. Consultá por versión, equipamiento, precio y disponibilidad.",
-    "equip": [
-      "Año 2003",
-      "Kilometraje: 394.000 km",
-      "Versión y equipamiento a confirmar"
-    ],
-    "fotos": [
-      { "src": "img/nissan-frontier-2003-01.webp", "cap": "Frente 3/4 con cartel Palotini Autos" },
-      { "src": "img/nissan-frontier-2003-02.webp", "cap": "Frente 3/4" },
-      { "src": "img/nissan-frontier-2003-03.webp", "cap": "Frente" },
-      { "src": "img/nissan-frontier-2003-04.webp", "cap": "Interior" },
-      { "src": "img/nissan-frontier-2003-05.webp", "cap": "Asientos delanteros" },
-      { "src": "img/nissan-frontier-2003-06.webp", "cap": "Tablero y volante" },
-      { "src": "img/nissan-frontier-2003-07.webp", "cap": "Asientos traseros" },
-      { "src": "img/nissan-frontier-2003-08.webp", "cap": "Lateral" },
-      { "src": "img/nissan-frontier-2003-09.webp", "cap": "Lateral 3/4" },
-      { "src": "img/nissan-frontier-2003-10.webp", "cap": "Caja de carga" },
-      { "src": "img/nissan-frontier-2003-11.webp", "cap": "Lateral y caja" },
-      { "src": "img/nissan-frontier-2003-12.webp", "cap": "Llantas y neumáticos" },
-      { "src": "img/nissan-frontier-2003-13.webp", "cap": "Interior" },
-      { "src": "img/nissan-frontier-2003-14.webp", "cap": "Trasera con cartel Palotini Autos" }
-    ],
-    "card": "img/nissan-frontier-2003-cover.webp",
-    "portada": "img/nissan-frontier-2003-01.webp"
   },
   {
     "slug": "audi-a5-sportback-2024",
@@ -2464,20 +2757,62 @@
       "Transmisión y equipamiento a confirmar"
     ],
     "fotos": [
-      { "src": "img/audi-a5-sportback-2024-01.webp", "cap": "Frente 3/4 con cartel Palotini Autos" },
-      { "src": "img/audi-a5-sportback-2024-02.webp", "cap": "Frente con cartel Palotini Autos" },
-      { "src": "img/audi-a5-sportback-2024-03.webp", "cap": "Llantas" },
-      { "src": "img/audi-a5-sportback-2024-04.webp", "cap": "Interior" },
-      { "src": "img/audi-a5-sportback-2024-05.webp", "cap": "Interior y puesto de manejo" },
-      { "src": "img/audi-a5-sportback-2024-06.webp", "cap": "Tablero" },
-      { "src": "img/audi-a5-sportback-2024-07.webp", "cap": "Consola central" },
-      { "src": "img/audi-a5-sportback-2024-08.webp", "cap": "Trasera 3/4" },
-      { "src": "img/audi-a5-sportback-2024-09.webp", "cap": "Trasera" },
-      { "src": "img/audi-a5-sportback-2024-10.webp", "cap": "Lateral trasero" },
-      { "src": "img/audi-a5-sportback-2024-11.webp", "cap": "Volante" },
-      { "src": "img/audi-a5-sportback-2024-12.webp", "cap": "Asientos" },
-      { "src": "img/audi-a5-sportback-2024-13.webp", "cap": "Interior trasero" },
-      { "src": "img/audi-a5-sportback-2024-14.webp", "cap": "Interior y butacas" }
+      {
+        "src": "img/audi-a5-sportback-2024-01.webp",
+        "cap": "Frente 3/4 con cartel Palotini Autos"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-02.webp",
+        "cap": "Frente con cartel Palotini Autos"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-03.webp",
+        "cap": "Llantas"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-04.webp",
+        "cap": "Interior"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-05.webp",
+        "cap": "Interior y puesto de manejo"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-06.webp",
+        "cap": "Tablero"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-07.webp",
+        "cap": "Consola central"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-08.webp",
+        "cap": "Trasera 3/4"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-09.webp",
+        "cap": "Trasera"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-10.webp",
+        "cap": "Lateral trasero"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-11.webp",
+        "cap": "Volante"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-12.webp",
+        "cap": "Asientos"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-13.webp",
+        "cap": "Interior trasero"
+      },
+      {
+        "src": "img/audi-a5-sportback-2024-14.webp",
+        "cap": "Interior y butacas"
+      }
     ],
     "card": "img/audi-a5-sportback-2024-cover.webp",
     "portada": "img/audi-a5-sportback-2024-01.webp"
